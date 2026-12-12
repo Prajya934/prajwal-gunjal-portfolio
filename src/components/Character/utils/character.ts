@@ -10,13 +10,13 @@ const setCharacter = (
 ) => {
   const loader = new GLTFLoader();
   const dracoLoader = new DRACOLoader();
-  dracoLoader.setDecoderPath("/draco/");
+  dracoLoader.setDecoderPath((import.meta.env.BASE_URL + "draco/"));
   loader.setDRACOLoader(dracoLoader);
 
   const loadCharacter = () => {
     return new Promise<GLTF | null>(async (resolve, reject) => {
       try {
-        const blobUrl = "/models/character.glb";
+        const blobUrl = (import.meta.env.BASE_URL + "models/character.glb");
 
         let character: THREE.Object3D;
         loader.load(

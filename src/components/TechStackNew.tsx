@@ -11,81 +11,81 @@ const techStack: TechItem[][] = [
   [
     {
       "name": "Java",
-      "icon": "/images/tech/tech-0.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-0.svg"),
       "url": "https://www.java.com/"
     },
     {
       "name": "Selenium",
-      "icon": "/images/tech/tech-1.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-1.svg"),
       "url": "https://www.selenium.dev/"
     },
     {
       "name": "TestNG",
-      "icon": "/images/tech/tech-2.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-2.svg"),
       "url": "https://testng.org/"
     },
     {
       "name": "Maven",
-      "icon": "/images/tech/tech-3.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-3.svg"),
       "url": "https://maven.apache.org/"
     },
     {
       "name": "Jenkins",
-      "icon": "/images/tech/tech-4.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-4.svg"),
       "url": "https://www.jenkins.io/"
     }
   ],
   [
     {
       "name": "Cucumber",
-      "icon": "/images/tech/tech-5.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-5.svg"),
       "url": "https://cucumber.io/"
     },
     {
       "name": "Postman",
-      "icon": "/images/tech/tech-6.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-6.svg"),
       "url": "https://www.postman.com/"
     },
     {
       "name": "SQL",
-      "icon": "/images/tech/tech-7.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-7.svg"),
       "url": "https://www.postgresql.org/"
     },
     {
       "name": "Python",
-      "icon": "/images/tech/tech-8.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-8.svg"),
       "url": "https://www.python.org/"
     },
     {
       "name": "Git",
-      "icon": "/images/tech/tech-9.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-9.svg"),
       "url": "https://git-scm.com/"
     }
   ],
   [
     {
       "name": "GitHub",
-      "icon": "/images/tech/tech-10.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-10.svg"),
       "url": "https://github.com/Prajya934"
     },
     {
       "name": "Claude AI",
-      "icon": "/images/tech/tech-11.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-11.svg"),
       "url": "https://claude.ai/"
     },
     {
       "name": "Power BI",
-      "icon": "/images/tech/tech-12.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-12.svg"),
       "url": "https://powerbi.microsoft.com/"
     },
     {
       "name": "Excel",
-      "icon": "/images/tech/tech-13.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-13.svg"),
       "url": "https://www.microsoft.com/microsoft-365/excel"
     },
     {
       "name": "VS Code",
-      "icon": "/images/tech/tech-14.svg",
+      "icon": (import.meta.env.BASE_URL + "images/tech/tech-14.svg"),
       "url": "https://code.visualstudio.com/"
     }
   ]
@@ -116,7 +116,7 @@ const TechStackNew = () => {
     <div className="techstack-new">
       <div className="techstack-video-container">
         <video ref={videoRef} preload="none" loop muted playsInline className="techstack-video">
-          <source src="/video/video.webm" type="video/webm" />
+          <source src={import.meta.env.BASE_URL + "video/video.webm"} type="video/webm" />
         </video>
         <div className="techstack-overlay"></div>
       </div>

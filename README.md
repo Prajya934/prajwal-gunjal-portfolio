@@ -31,3 +31,6 @@ Every certificate has an individual plain-language description, skill highlights
 
 ## Public deployment
 For a Vite build, import this public GitHub repository into Vercel, select your personal Hobby scope, keep the repository root and Vite defaults, and deploy. The Windows publishing bundle contains a helper to push the portfolio and run a production deployment. Production URL is assigned by Vercel; verify the public URL without signing in.
+
+## GitHub Pages publishing (updated)
+Extract the whole archive and run `PUBLISH-PORTFOLIO.bat`. The helper clones the repository, including when it is empty, and pushes the source and assets without force-pushing. Review the public contact details, resume and certificates before typing YES. In the Pages settings opened by the helper, select GitHub Actions as the publishing source, then run the included deployment workflow from the Actions tab. The workflow builds with `npm run build -- --mode pages`, copies an SPA fallback and deploys the generated dist folder. The normal development and Vercel build keep their root base. The expected GitHub Pages URL is https://prajya934.github.io/prajwal-gunjal-portfolio/ after a successful workflow run.

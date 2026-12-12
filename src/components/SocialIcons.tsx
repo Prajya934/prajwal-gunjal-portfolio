@@ -66,7 +66,7 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <a className="resume-button" href="/resume.pdf" target="_blank" rel="noopener noreferrer" download="Prajwal_Gunjal_Adv-2027.pdf">
+      <a className="resume-button" href={import.meta.env.BASE_URL + "resume.pdf"} target="_blank" rel="noopener noreferrer" download="Prajwal_Gunjal_Adv-2027.pdf">
         <HoverLinks text="RESUME" />
         <span>
           <TbNotes />

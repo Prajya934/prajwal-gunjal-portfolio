@@ -15,7 +15,7 @@ const Landing = ({ children }: PropsWithChildren) => (
         <p className="hero-eyebrow">I work as a</p>
         <h2>Quality<br />Engineer</h2>
         <p className="hero-role">QA &amp; Automation</p>
-        <div className="hero-actions"><a href="#work">Explore my work</a><a href="/resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a></div>
+        <div className="hero-actions"><a href="#work">Explore my work</a><a href={import.meta.env.BASE_URL + "resume.pdf"} target="_blank" rel="noreferrer">Resume ↗</a></div>
       </div>
     </div>
   </section>

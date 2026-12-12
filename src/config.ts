@@ -57,8 +57,8 @@ export const config = {
       "issuer": "Udemy",
       "date": "27 May 2026",
       "detail": "49.5 hours",
-      "image": "/certificates/api-testing.webp",
-      "document": "/certificates/api-testing-original.webp",
+      "image": (import.meta.env.BASE_URL + "certificates/api-testing.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/api-testing-original.webp"),
       "category": "QA & Testing",
       "description": "Completed 49.5 hours of API testing training using Postman, SoapUI and RestAssured. The course supports API request and response validation and automated service-level testing.",
       "tags": [
@@ -73,8 +73,8 @@ export const config = {
       "issuer": "Udemy",
       "date": "23 Apr 2026",
       "detail": "23 hours",
-      "image": "/certificates/manual-testing.webp",
-      "document": "/certificates/manual-testing-original.webp",
+      "image": (import.meta.env.BASE_URL + "certificates/manual-testing.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/manual-testing-original.webp"),
       "category": "QA & Testing",
       "description": "Completed 23 hours of training in manual software testing, Agile practices and Jira. Relevant to test case design, defect reporting and collaboration in software delivery teams.",
       "tags": [
@@ -89,8 +89,8 @@ export const config = {
       "issuer": "Testlio",
       "date": "8 Dec 2026",
       "detail": "Score: 100%",
-      "image": "/certificates/testlio.webp",
-      "document": "/certificates/testlio.pdf",
+      "image": (import.meta.env.BASE_URL + "certificates/testlio.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/testlio.pdf"),
       "category": "QA & Testing",
       "description": "Passed Testlio’s Freelancer Conduct Guidelines course with a score of 100%. Covers professional conduct expectations for freelance testing engagements.",
       "tags": [
@@ -104,8 +104,8 @@ export const config = {
       "issuer": "Udemy",
       "date": "27 May 2026",
       "detail": "10.5 hours",
-      "image": "/certificates/claude-code.webp",
-      "document": "/certificates/claude-code-original.webp",
+      "image": (import.meta.env.BASE_URL + "certificates/claude-code.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/claude-code-original.webp"),
       "category": "AI & Automation",
       "description": "Completed 10.5 hours of training in Claude Code, hooks, Model Context Protocol (MCP) and agentic AI workflows. Relevant to exploring AI-assisted testing and structured test generation.",
       "tags": [
@@ -120,8 +120,8 @@ export const config = {
       "issuer": "PySpiders",
       "date": "9 Feb 2026",
       "detail": "Python, SQL, NumPy, Pandas, Matplotlib, Seaborn, Power BI",
-      "image": "/certificates/pyspiders-preview.webp",
-      "document": "/certificates/pyspiders-original.png",
+      "image": (import.meta.env.BASE_URL + "certificates/pyspiders-preview.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/pyspiders-original.png"),
       "category": "Data & Analytics",
       "description": "Completed practical data analytics training covering Python, SQL, NumPy, Pandas, Matplotlib, Seaborn and Power BI. Relevant to backend data validation, data analysis and reporting.",
       "tags": [
@@ -136,8 +136,8 @@ export const config = {
       "issuer": "Deloitte · Forage",
       "date": "23 Oct 2026",
       "detail": "Data analysis and forensic technology",
-      "image": "/certificates/deloitte.webp",
-      "document": "/certificates/deloitte.pdf",
+      "image": (import.meta.env.BASE_URL + "certificates/deloitte.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/deloitte.pdf"),
       "category": "Data & Analytics",
       "description": "Completed a Deloitte virtual job simulation through Forage, with practical tasks in data analysis and forensic technology. This is a job simulation, not employment at Deloitte.",
       "tags": [
@@ -151,8 +151,8 @@ export const config = {
       "issuer": "Tata · Forage",
       "date": "23 Oct 2026",
       "detail": "AI-assisted risk profiling and data storytelling",
-      "image": "/certificates/tata.webp",
-      "document": "/certificates/tata.pdf",
+      "image": (import.meta.env.BASE_URL + "certificates/tata.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/tata.pdf"),
       "category": "AI & Automation",
       "description": "Completed a Tata virtual job simulation through Forage covering exploratory analysis, risk profiling, AI-assisted delinquency prediction and data storytelling for collections strategy.",
       "tags": [
@@ -167,8 +167,8 @@ export const config = {
       "issuer": "AWS · Forage",
       "date": "8 Feb 2025",
       "detail": "Scalable hosting architecture",
-      "image": "/certificates/aws.webp",
-      "document": "/certificates/aws.pdf",
+      "image": (import.meta.env.BASE_URL + "certificates/aws.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/aws.pdf"),
       "category": "Cloud & Architecture",
       "description": "Completed an AWS virtual job simulation through Forage involving the design of a simple, scalable hosting architecture. This is a job simulation, not an AWS professional certification.",
       "tags": [
@@ -182,8 +182,8 @@ export const config = {
       "issuer": "Itronix Solutions",
       "date": "29 Dec 2025",
       "detail": "Certificate of completion",
-      "image": "/certificates/power-bi.webp",
-      "document": "/certificates/power-bi-original.webp",
+      "image": (import.meta.env.BASE_URL + "certificates/power-bi.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/power-bi-original.webp"),
       "category": "Data & Analytics",
       "description": "Completed the Itronix Solutions Power BI course. This credential supports my knowledge of business intelligence, data visualization and dashboard reporting.",
       "tags": [
@@ -197,8 +197,8 @@ export const config = {
       "issuer": "Itronix Solutions",
       "date": "29 Dec 2025",
       "detail": "Certificate of completion",
-      "image": "/certificates/python-data.webp",
-      "document": "/certificates/python-data-original.webp",
+      "image": (import.meta.env.BASE_URL + "certificates/python-data.webp"),
+      "document": (import.meta.env.BASE_URL + "certificates/python-data-original.webp"),
       "category": "Data & Analytics",
       "description": "Completed the Itronix Solutions Python for Data Science course. It complements my Python and data analytics training and supports data-focused problem solving.",
       "tags": [
@@ -274,7 +274,7 @@ export const config = {
       "category": "Automation Testing",
       "technologies": "Java, Selenium WebDriver, TestNG, Maven, Jenkins",
       "description": "Automated pagination, page-size selection, navigation and data verification. Used XPath, explicit waits and JavaScript Executor for dynamic elements; captured screenshots and execution logs and integrated the suite with Jenkins.",
-      "image": "/images/idh.svg",
+      "image": (import.meta.env.BASE_URL + "images/idh.svg"),
       "link": ""
     },
     {
@@ -283,7 +283,7 @@ export const config = {
       "category": "Generative AI",
       "technologies": "Claude AI, Prompt Engineering",
       "description": "Built a prototype that generates structured test scenarios and test cases from application requirements and user-defined scenarios.",
-      "image": "/images/ai-test.svg",
+      "image": (import.meta.env.BASE_URL + "images/ai-test.svg"),
       "link": ""
     },
     {
@@ -292,7 +292,7 @@ export const config = {
       "category": "Web Application Testing",
       "technologies": "Selenium WebDriver, Java, POM, Maven",
       "description": "Designed positive and negative login test cases and automated them using Selenium WebDriver, Java, Page Object Model and Maven.",
-      "image": "/images/login.svg",
+      "image": (import.meta.env.BASE_URL + "images/login.svg"),
       "link": ""
     },
     {
@@ -301,7 +301,7 @@ export const config = {
       "category": "GitHub Portfolio Project",
       "technologies": "Java, Selenium WebDriver",
       "description": "Personal GitHub repository for a shipment-tracking test automation project.",
-      "image": "/images/shipment.svg",
+      "image": (import.meta.env.BASE_URL + "images/shipment.svg"),
       "link": "https://github.com/Prajya934/shipment-tracker-selenium"
     }
   ],
