@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16120d"/><stop offset="1" stop-color="#2a1816"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="990" cy="170" r="170" fill="#f5b45d" opacity=".14"/>
+  <text x="80" y="92" fill="#fff" font-size="44" font-family="Arial, sans-serif" font-weight="700">SHIPMENT TRACKER SELENIUM</text>
+  <text x="80" y="132" fill="#f6bc6f" font-size="22" font-family="Arial, sans-serif">Automation-focused portfolio project for shipment tracking flows</text>
+  <rect x="90" y="200" width="1020" height="390" rx="28" fill="#121212" stroke="#f3b56d" stroke-opacity=".4"/>
+  <rect x="120" y="240" width="220" height="310" rx="20" fill="#1c1c1c"/>
+  <text x="145" y="284" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="700">Tracking Status</text>
+  <rect x="145" y="320" width="170" height="36" rx="18" fill="#2b2b2b"/>
+  <text x="175" y="344" fill="#d7d7d7" font-size="16" font-family="Arial, sans-serif">AWB123456789</text>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#ddd">
+    <text x="145" y="402">• Order placed</text>
+    <text x="145" y="438">• In transit</text>
+    <text x="145" y="474">• Out for delivery</text>
+  </g>
+  <rect x="380" y="240" width="330" height="310" rx="20" fill="#1c1c1c"/>
+  <text x="410" y="284" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="700">Automation Focus</text>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#ddd">
+    <text x="410" y="334">• Search and status validation</text>
+    <text x="410" y="372">• Table and details checks</text>
+    <text x="410" y="410">• Reusable Selenium test flows</text>
+    <text x="410" y="448">• Java project structure on GitHub</text>
+  </g>
+  <rect x="750" y="240" width="330" height="310" rx="20" fill="#1c1c1c"/>
+  <text x="780" y="284" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="700">Tech Stack</text>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#ddd">
+    <text x="780" y="334">• Java</text>
+    <text x="780" y="372">• Selenium WebDriver</text>
+    <text x="780" y="410">• Locators and assertions</text>
+    <text x="780" y="448">• GitHub portfolio repo</text>
+  </g>
+  <text x="80" y="665" fill="#d8d1c9" font-size="20" font-family="Arial, sans-serif">Java · Selenium WebDriver · GitHub</text>
+</svg>

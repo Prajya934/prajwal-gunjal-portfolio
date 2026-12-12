@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1220"/><stop offset="1" stop-color="#1c1a36"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="1020" cy="170" r="170" fill="#6ea8ff" opacity=".14"/>
+  <text x="80" y="92" fill="#fff" font-size="44" font-family="Arial, sans-serif" font-weight="700">FACEBOOK LOGIN – MANUAL &amp; AUTOMATION TESTING</text>
+  <text x="80" y="132" fill="#7db1ff" font-size="22" font-family="Arial, sans-serif">Positive &amp; negative login scenarios with reusable page objects</text>
+  <rect x="115" y="205" width="400" height="360" rx="26" fill="#f6f8fb"/>
+  <rect x="160" y="255" width="310" height="50" rx="12" fill="#dbe4f1"/>
+  <text x="180" y="286" fill="#59708a" font-size="18" font-family="Arial, sans-serif">Email or phone number</text>
+  <rect x="160" y="330" width="310" height="50" rx="12" fill="#dbe4f1"/>
+  <text x="180" y="361" fill="#59708a" font-size="18" font-family="Arial, sans-serif">Password</text>
+  <rect x="160" y="410" width="310" height="56" rx="14" fill="#2374ff"/>
+  <text x="265" y="446" fill="#fff" font-size="22" font-family="Arial, sans-serif" font-weight="700">Log In</text>
+  <rect x="640" y="205" width="420" height="360" rx="26" fill="#121722" stroke="#7db1ff" stroke-opacity=".45"/>
+  <text x="680" y="255" fill="#fff" font-size="24" font-family="Arial, sans-serif" font-weight="700">Covered Checks</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#dbe4ef">
+    <text x="680" y="310">✓ Valid login flow</text>
+    <text x="680" y="352">✓ Invalid password error</text>
+    <text x="680" y="394">✓ Empty-field validation</text>
+    <text x="680" y="436">✓ Page Object Model structure</text>
+    <text x="680" y="478">✓ Selenium automation with Maven</text>
+  </g>
+  <text x="80" y="665" fill="#bfcad1" font-size="20" font-family="Arial, sans-serif">Selenium WebDriver · Java · Page Object Model · Maven</text>
+</svg>
