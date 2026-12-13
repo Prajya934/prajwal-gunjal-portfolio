@@ -269,6 +269,16 @@ export const config = {
   },
   "projects": [
     {
+      "id": 5,
+      "title": "Snapdeal – End-to-End Test Automation Framework",
+      "category": "Featured QA Automation Project",
+      "technologies": "Java, Selenium WebDriver, TestNG, Cucumber BDD, Maven, POM, Apache POI, Extent Reports, Jenkins, Docker, Selenium Grid",
+      "description": "Built a reusable e-commerce automation framework with data-driven testing, ThreadLocal browser management, parallel execution and CI reporting. Verified Jenkins smoke (7/7) and BDD (12/12), plus Chrome and Firefox on Linux Grid (3/3 each). Includes real execution evidence and four potential defects documented for investigation.",
+      "image": "https://raw.githubusercontent.com/Prajya934/snapdeal-automation-framework/main/docs/evidence/Jenkins-Extent-Report.webp",
+      "imageLabel": "Actual Jenkins execution report",
+      "link": "https://github.com/Prajya934/snapdeal-automation-framework"
+    },
+    {
       "id": 1,
       "title": "IDH – Test Automation Framework",
       "category": "Automation Testing",

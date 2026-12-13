@@ -22,10 +22,10 @@ const MyWorks = () => {
             <>
               <div className="myworks-card-number">0{index + 1}</div>
               <div className="myworks-card-image">
-                <img src={project.image} alt={`Illustration of ${project.title}`} loading="lazy" decoding="async" />
+                <img src={project.image} alt={`${project.imageLabel || "Illustration"} — ${project.title}`} loading="lazy" decoding="async" />
               </div>
               <div className="myworks-card-info">
-                <small className="project-image-label">Project illustration</small>
+                <small className="project-image-label">{project.imageLabel || "Project illustration"}</small>
                 <h3>{project.title}</h3>
                 <p className="myworks-card-category">{project.category}</p>
                 <p className="myworks-card-description">{project.description}</p>

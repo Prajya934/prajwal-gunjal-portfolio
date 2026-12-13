@@ -25,8 +25,8 @@ const Work = () => {
                 <div className="work-card-category">{project.category}</div>
               </div>
 
-              <WorkImage image={project.image} alt={`Illustration of ${project.title}`} link={project.link} />
-              <span className="project-image-label">Project illustration</span>
+              <WorkImage image={project.image} alt={`${project.imageLabel || "Illustration"} — ${project.title}`} link={project.link} />
+              <span className="project-image-label">{project.imageLabel || "Project illustration"}</span>
 
               <div className="work-info">
                 <div className="work-title">
