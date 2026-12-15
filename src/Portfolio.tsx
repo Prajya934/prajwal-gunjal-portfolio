@@ -64,8 +64,12 @@ export default function Portfolio(){
  <main id="home">
  <section className="studio hero">
  <div><div className="tag">HELLO, I’M</div><h1>Prajwal <br/>Gunjal</h1><p>Pune, Maharashtra, India</p></div>
- <a className="desk" href="#lab" aria-label="Enter the QA lab"><Motion name="desk"/><span>Run a test ↓</span></a>
- <div><div className="tag">QA &amp; AUTOMATION</div><h2>Quality <br/>Engineer</h2><div className="actions"><a className="pill lilac" href="#work">Explore work ↓</a>{cv}</div></div>
+ <a className="desk" href="#lab" aria-label="Enter the QA lab"><Motion name="desk"/><span>See the demo ↓</span></a>
+ <div><div className="tag">QA &amp; AUTOMATION</div><h2>Quality <br/>Engineer</h2><div className="actions buddies">
+<a className="pill friend lilac" href="#work">Explore My Work<b aria-hidden="true">→</b></a>
+<a className="pill friend" href={base+"resume.pdf"} download>Download Resume<b aria-hidden="true">↓</b></a>
+<a className="pill friend" href="#contact">Let’s Connect<b aria-hidden="true">♡</b></a>
+</div></div>
  </section>
  <section className="studio story" id="about"><div><div className="tag">01 / EXPERIENCE</div><h2>Testing at <em>Cognizant.</em></h2><h3>Quality Engineer Trainee</h3>
  <p>February – October 2026 · Pune</p><p>I automated delivery history checks with Selenium, Java and TestNG. I tested pagination and navigation, verified the results with SQL and reported defects with screenshots and logs.</p>

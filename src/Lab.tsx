@@ -18,7 +18,7 @@ export default function Lab(){
  const response=id.trim()==='QA-204'?200:id.trim()?404:400
  function reset(){show([]);hint('');mark([])}
  return <section id="lab" className="studio">
- <div className="tag">02 / INTERACTIVE LAB</div><h2>Try a <em>QA check.</em></h2>
+ <div className="tag">02 / INTERACTIVE LAB</div><h2>Interactive <em>Testing Demo</em></h2>
  <div className="switches">{tabs.map((t,i)=><button key={t} aria-pressed={tab===i} onClick={()=>{select(i);reset()}}>{t}</button>)}</div>
  <div className="console">
  <div><div className="tag">LOCAL SIMULATION</div>
