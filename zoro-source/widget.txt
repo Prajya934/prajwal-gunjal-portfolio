@@ -65,9 +65,9 @@ reset()
 function init(){
  return ready??=(async()=>{try{await __wbg_init({module_or_path:media.model||new URL('tern_engine_bg.wasm',rootURL)});return true}catch(e){return false}})()
 }
-function openChat(){pause();box.hidden=false;launch.hidden=true;launch.setAttribute('aria-expanded','true');init();input.focus({preventScroll:true})}
+function openChat(){pause();host.classList.add('chat-open');box.hidden=false;launch.hidden=true;launch.setAttribute('aria-expanded','true');init();input.focus({preventScroll:true})}
 launch.onclick=openChat
-$('#close').onclick=()=>{recognition?.abort();box.hidden=true;launch.hidden=false;launch.setAttribute('aria-expanded','false');launch.focus()}
+$('#close').onclick=()=>{recognition?.abort();host.classList.remove('chat-open');box.hidden=true;launch.hidden=false;launch.setAttribute('aria-expanded','false');launch.focus()}
 $('#clear').onclick=reset
 sh.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dlg.open&&!box.hidden)$('#close').click()})
 function clean(q){return q.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}

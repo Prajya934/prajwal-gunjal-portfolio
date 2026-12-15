@@ -1,10 +1,23 @@
 import "./styles/Work.css";
+import { useEffect, useRef } from "react";
 import WorkImage from "./WorkImage";
 import { config } from "../config";
 import { Link } from "react-router-dom";
 
 
 const Work = () => {
+  const actions = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!actions.current || !window.IntersectionObserver) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle("project-actions-visible", entry.isIntersecting);
+    });
+    observer.observe(actions.current);
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove("project-actions-visible");
+    };
+  }, []);
 
 
   return (
@@ -38,7 +51,7 @@ const Work = () => {
                 {index === 0 && <div className="runs"><span>Jenkins smoke · 7/7</span><span>BDD · 12/12</span></div>}
                 <h5>Tools & features</h5>
                 <p className="work-tools">{project.technologies}</p>
-                {index === 0 && <div className="project-actions">
+                {index === 0 && <div ref={actions} className="project-actions">
                   <a href={project.link} target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
                   <button type="button" onClick={() => window.dispatchEvent(new Event("zoro:snapdeal"))}>Ask ZORO about Snapdeal</button>
                 </div>}

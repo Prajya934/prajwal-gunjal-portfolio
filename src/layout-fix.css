@@ -28,3 +28,7 @@ html{scroll-padding-top:88px}body{background:#0b080c;overflow-x:hidden;user-sele
 .project-actions :is(a,button):hover{border-color:white}
 @media(max-width:900px){.work-flex .featured-project{display:flex;flex-direction:column;align-items:stretch}}
 .featured-project .work-info p{color:#ebe5f7;font-weight:400}
+@media(max-width:700px){
+  body .icons-section .resume-button{display:none}
+  body.project-actions-visible #zoro-qa:not(.chat-open){visibility:hidden}
+}
