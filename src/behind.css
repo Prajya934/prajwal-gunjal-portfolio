@@ -1,0 +1,32 @@
+.backstage{position:relative;scroll-margin-top:56px}
+.backstage #lab{position:absolute;top:0}
+.bc-grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4%;margin-top:30px}
+.bc-art{background:radial-gradient(ellipse at 42% 55%,#503667,#191322 76%);border:1px solid #493758;border-radius:28px;padding:16px 0 20px}
+.studio button.bc-stage{display:block;width:100%;background:none;border:none;padding:0;border-radius:24px}
+.bc-stage svg{display:block;width:100%;height:auto}
+.bc-tools,.bc-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.bc-tools{justify-content:center}
+.bc-tabs{margin:18px 0 26px}
+.bc-grid button{font-size:14px;padding:10px 13px}
+.bc-grid button:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.bc-tabs button[aria-pressed=true]{background:var(--lilac);color:#1a1124}
+.bc-copy h3{font-size:clamp(24px,2.3vw,34px);margin:0}
+.bc-copy p{margin:12px 0 20px;min-height:5em}
+.bc-copy .bc-next{color:var(--ice);border-color:#45786c}
+.bc-arm{transform-origin:114px 226px}
+.bc-head{transform-origin:170px 203px}
+.typing .bc-arm,.typing .bc-right{animation:bcType .37s infinite alternate}
+.typing .bc-right{animation-delay:-.37s}
+.bc-eyes{transform-origin:170px 154px;animation:bcBlink 4s infinite}
+.wave .bc-arm{animation:bcWave 2.2s ease-in-out}
+.sip .bc-cup{animation:bcDrink 2.2s ease-in-out;transform-origin:71px 244px}
+.sip .bc-arm{animation:bcReach 2.2s ease-in-out}
+.sleep .bc-head{transform:rotate(10deg) translateY(7px)}
+@keyframes bcType{to{transform:translateY(-6px)}}
+@keyframes bcBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+@keyframes bcWave{20%,50%,80%{transform:rotate(-162deg)}35%,65%{transform:rotate(-190deg)}}
+@keyframes bcDrink{15%,85%{transform:translate(0,-4px)}40%,60%{transform:translate(92px,-49px) rotate(12deg)}}
+@keyframes bcReach{15%,85%{transform:rotate(122deg)}40%,60%{transform:rotate(-89deg)}}
+@media(max-width:850px){.bc-grid{grid-template-columns:1fr;gap:24px}.bc-art{width:min(100%,520px);margin:auto}.bc-tabs{display:grid;grid-template-columns:1fr 1fr;margin:14px 0}.bc-copy p{min-height:0}.bc-grid button:not(.bc-stage){min-height:44px;padding:9px}.backstage{scroll-margin-top:60px}}
+@media(max-width:570px){.topbar{gap:8px;justify-content:space-between}.topbar .brand{margin-right:0}.topbar a[href="#behind-code"]{max-width:68px;text-align:center;line-height:1.15}}
+@media(max-width:360px){.topbar button{max-width:80px}.bc-grid button{font-size:12px}}

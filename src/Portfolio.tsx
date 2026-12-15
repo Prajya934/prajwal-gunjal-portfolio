@@ -3,7 +3,7 @@ import {config} from './config'
 import Work from './components/Work'
 import Tech from './components/TechStackNew'
 import Profile from './components/ProfileDetails'
-import Lab from './Lab'
+import BehindCode from './Lab'
 import './studio.css'
 const base=import.meta.env.BASE_URL
 const repo=config.projects[0].link
@@ -60,11 +60,11 @@ export default function Portfolio(){
  return <div className="portfolio">
  <nav className="topbar"><a href="#home" className="brand">PG <span>PRAJWAL GUNJAL</span></a>
  <button onClick={()=>dialog.current?.showModal()}>Recruiter mode</button>
- <a href="#lab">QA Lab</a><a href="#work">Work</a><a href="#education">Profile</a><a href="#contact">Contact</a></nav>
+ <a href="#behind-code">Behind the Code</a><a href="#work">Work</a><a href="#education">Profile</a><a href="#contact">Contact</a></nav>
  <main id="home">
  <section className="studio hero">
  <div><div className="tag">HELLO, I’M</div><h1>Prajwal <br/>Gunjal</h1><p>Pune, Maharashtra, India</p></div>
- <a className="desk" href="#lab" aria-label="Enter the QA lab"><Motion name="desk"/><span>See the demo ↓</span></a>
+ <a className="desk" href="#behind-code" aria-label="Explore Behind the Code"><Motion name="desk"/><span>How I work ↓</span></a>
  <div><div className="tag">QA &amp; AUTOMATION</div><h2>Quality <br/>Engineer</h2><div className="actions buddies">
 <a className="pill friend lilac" href="#work">Explore My Work<b aria-hidden="true">→</b></a>
 <a className="pill friend" href={base+"resume.pdf"} download>Download Resume<b aria-hidden="true">↓</b></a>
@@ -74,7 +74,7 @@ export default function Portfolio(){
  <section className="studio story" id="about"><div><div className="tag">01 / EXPERIENCE</div><h2>Testing at <em>Cognizant.</em></h2><h3>Quality Engineer Trainee</h3>
  <p>February – October 2026 · Pune</p><p>I automated delivery history checks with Selenium, Java and TestNG. I tested pagination and navigation, verified the results with SQL and reported defects with screenshots and logs.</p>
  <p>I set up Jenkins to run the suite with Maven and tested ShipExec Management Studio and Thin Client manually.</p></div><Motion name="walk"/></section>
- <Lab/><Work/><Evidence/><Tech/><Profile/>
+ <BehindCode/><Work/><Evidence/><Tech/><Profile/>
  <section className="studio story end" id="contact"><div><div className="tag">CONTACT / PUNE</div><h2>Get in <em>touch.</em></h2><a href={'mailto:'+mail}>{mail}</a><div className="actions">{cv}<a className="pill" href={config.contact.github}>GitHub ↗</a><a className="pill" href={config.contact.linkedin}>LinkedIn ↗</a></div></div><Motion name="robot"/></section>
  </main>
  <dialog className="brief" ref={dialog} aria-label="Recruiter mode"><button className="exit" aria-label="Close" onClick={()=>dialog.current?.close()}>×</button><div className="tag">RECRUITER MODE</div><h2>Prajwal Gunjal</h2><p>QA automation · Pune or remote</p>
