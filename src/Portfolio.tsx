@@ -16,26 +16,23 @@ function Motion({name}:{name:string}){
   const reduced=matchMedia('(prefers-reduced-motion: reduce)')
   function draw(){
    if(reduced.matches){v.pause();return}
+   if(name==='mochi'&&!v.hasAttribute('src')){
+    v.src=base+'video/mochi.mp4'
+    return
+   }
    const r=v.getBoundingClientRect()
-   if(name==='walk'){
-    if(v.readyState<1||r.top>innerHeight||r.bottom<0)return
+   if(name==='mochi'){
+    if(!Number.isFinite(v.duration)||v.readyState<1||r.top>innerHeight||r.bottom<0)return
     const progress=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8+r.height*.25)))
     const t=progress*(v.duration-.06)
     if(Math.abs(v.currentTime-t)>.028)v.currentTime=t
    }else if(r.bottom>0&&r.top<innerHeight){if(v.paused)v.play().catch(()=>{})}else v.pause()
   }
-  let clip=''
-  const cancel=new AbortController()
-  if(name==='walk'&&!reduced.matches){
-   fetch(base+'video/walk.mp4',{signal:cancel.signal}).then(r=>r.blob()).then(blob=>{
-    if(cancel.signal.aborted)return
-    clip=URL.createObjectURL(blob);v.src=clip
-   }).catch(()=>{})
-  }
+  window.addEventListener('resize',draw)
   v.addEventListener('loadedmetadata',draw);window.addEventListener('scroll',draw,{passive:true});reduced.addEventListener('change',draw);draw()
-  return ()=>{cancel.abort();if(clip)URL.revokeObjectURL(clip);window.removeEventListener('scroll',draw);v.removeEventListener('loadedmetadata',draw);reduced.removeEventListener('change',draw)}
+  return ()=>{window.removeEventListener('resize',draw);window.removeEventListener('scroll',draw);v.removeEventListener('loadedmetadata',draw);reduced.removeEventListener('change',draw)}
  },[name])
- return <video ref={ref} muted loop={name!=='walk'} playsInline preload={name==='desk'?'auto':'metadata'} aria-hidden="true" poster={base+'video/'+name+'.webp'} src={name==='walk'?undefined:base+'video/'+name+'.mp4'}/>
+ return <video ref={ref} muted loop={name!=='mochi'} playsInline style={name==='mochi'?{aspectRatio:'800 / 540'}:undefined} preload={name==='robot'?'metadata':'auto'} aria-hidden="true" poster={base+'video/'+name+'.webp'} src={name==='mochi'?undefined:base+'video/'+name+'.mp4'}/>
 }
 function Evidence(){
  const [latest,update]=useState('')
@@ -73,7 +70,7 @@ export default function Portfolio(){
  </section>
  <section className="studio story" id="about"><div><div className="tag">01 / EXPERIENCE</div><h2>Testing at <em>Cognizant.</em></h2><h3>Quality Engineer Trainee</h3>
  <p>February – October 2026 · Pune</p><p>I automated delivery history checks with Selenium, Java and TestNG. I tested pagination and navigation, verified the results with SQL and reported defects with screenshots and logs.</p>
- <p>I set up Jenkins to run the suite with Maven and tested ShipExec Management Studio and Thin Client manually.</p></div><Motion name="walk"/></section>
+ <p>I set up Jenkins to run the suite with Maven and tested ShipExec Management Studio and Thin Client manually.</p></div><Motion name="mochi"/></section>
  <BehindCode/><Work/><Evidence/><Tech/><Profile/>
  <section className="studio story end" id="contact"><div><div className="tag">CONTACT / PUNE</div><h2>Get in <em>touch.</em></h2><a href={'mailto:'+mail}>{mail}</a><div className="actions">{cv}<a className="pill" href={config.contact.github}>GitHub ↗</a><a className="pill" href={config.contact.linkedin}>LinkedIn ↗</a></div></div><Motion name="robot"/></section>
  </main>
