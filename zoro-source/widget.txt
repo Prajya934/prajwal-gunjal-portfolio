@@ -1,5 +1,5 @@
 const rootURL=new URL('.',document.currentScript.src||location.href)
-const media=window.zFiles||{}, pdf=media.pdf||new URL('../resume.pdf',rootURL).href
+const media=window.zFiles||{}, pdf=media.pdf||new URL('../resume.pdf?v=4d6de30',rootURL).href
 const host=document.createElement('div');host.id='zoro-qa';document.body.append(host)
 const sh=host.attachShadow({mode:'open'})
 const orb='<svg width="46" height="46" viewBox="0 0 54 54" aria-hidden="true"><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#75ffdb"/><stop offset=".55" stop-color="#ceb5ff"/><stop offset="1" stop-color="#8643ff"/></linearGradient></defs><g fill="none" stroke="url(#t)" stroke-width="1.5"><ellipse rx="25" ry="16" transform="translate(27 27) rotate(-42)"/><ellipse rx="25" ry="16" transform="translate(27 27) rotate(42)"/><circle r="19" cx="27" cy="27"/></g><path d="M19 18h18L24 33h12v4H17v-3l13-12H19z" fill="url(#t)"/></svg>'
@@ -42,7 +42,7 @@ $('#openPDF').href=$('#savePDF').href=pdf
 function pause(){document.querySelector('video[data-demo]')?.pause()}
 function resume(n=1){
  pause()
- if(!paper.childElementCount)for(let i=0;i<2;i++){let img=document.createElement('img');img.alt='Résumé page '+(i+1);img.src=media['p'+i]||new URL('page'+i+'.png',rootURL).href;paper.append(img)}
+ if(!paper.childElementCount)for(let i=0;i<2;i++){let img=document.createElement('img');img.alt='Résumé page '+(i+1);img.src=media['p'+i]||new URL('page'+i+'.png?v=4d6de30',rootURL).href;paper.append(img)}
  if(!dlg.open)dlg.showModal()
  const scroll=()=>paper.scrollTop=n===2?paper.lastChild.offsetTop-paper.offsetTop:0
  paper.firstChild.onload=scroll;requestAnimationFrame(scroll)
