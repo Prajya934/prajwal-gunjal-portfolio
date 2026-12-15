@@ -34,9 +34,9 @@ dialog header{background:#171222;font-size:14px;flex-wrap:wrap;padding:10px 14px
 <div id="log" role="log" aria-live="polite"></div>
 <nav><button>Snapdeal</button><button>Experience</button><button>Projects</button><button>Education</button></nav>
 <form><input aria-label="Ask about Prajwal" placeholder="Ask about Prajwal…" maxlength="400" required autocomplete="off"><button id="mic" type="button" aria-label="Dictate a question" title="Dictate a question" aria-pressed="false"><svg width="19" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v4M8 23h8"/></svg></button><button id="send" aria-label="Send">↑</button></form>
-<div id="hint"></div><footer><button id="cv">Original résumé ↗</button><span class="sp"></span><a href="mailto:gunjalprajwal69@gmail.com">Email</a><button id="clear">Reset</button></footer>
+<div id="hint"></div><footer><button id="cv">Résumé ↗</button><span class="sp"></span><a href="mailto:gunjalprajwal69@gmail.com">Email</a><button id="clear">Reset</button></footer>
 </section>
-<dialog aria-label="Prajwal Gunjal original résumé" data-lenis-prevent><header><b>Original résumé</b><small>PDF · 2 pages</small><span class="sp"></span><a id="openPDF" target="_blank" rel="noopener">Open PDF ↗</a><a id="savePDF" download="Prajwal_Gunjal_Adv-2027.pdf" class="action">Download ↓</a><button class="x" id="dismiss" aria-label="Close résumé">×</button></header><div id="paper" tabindex="0"></div></dialog>`
+<dialog aria-label="Prajwal Gunjal résumé" data-lenis-prevent><header><b>Résumé</b><small>PDF · 2 pages</small><span class="sp"></span><a id="openPDF" target="_blank" rel="noopener">Open PDF ↗</a><a id="savePDF" download="Prajwal_Gunjal_Adv-2027.pdf" class="action">Download ↓</a><button class="x" id="dismiss" aria-label="Close résumé">×</button></header><div id="paper" tabindex="0"></div></dialog>`
 const $=s=>sh.querySelector(s),box=$('#chat'),launch=$('#launch'),log=$('#log'),input=$('input'),dlg=$('dialog'),paper=$('#paper'),hint=$('#hint')
 $('#openPDF').href=$('#savePDF').href=pdf
 function pause(){document.querySelector('video[data-demo]')?.pause()}
@@ -50,7 +50,7 @@ function resume(n=1){
 $('#dismiss').onclick=()=>dlg.close();$('#cv').onclick=()=>resume()
 document.addEventListener('click',e=>{
  const a=e.target.closest?.('a[href$="resume.pdf"],[data-open-cv]')
- if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();e.stopPropagation();resume()}
+ if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();e.stopPropagation();a.closest('dialog')?.close();resume()}
 },true)
 function say(s,user=false,ref=''){
  const p=document.createElement('div');p.className='msg'+(user?' me':'');p.textContent=s
@@ -77,7 +77,7 @@ async function match(q){
  if(/^(tell me more|more|go on|elaborate|details|what else|can you elaborate)$/.test(text)&&last>=0&&last<25){let map=[1,5,1,6,5,7,8,11,9,6,5,12,11,1,4,6,19,18,17,20,19,0,21,6,3];last=map[last];return [facts[last][3],facts[last][1]]}
  const no=['I couldn’t confirm that from the résumé or project notes. Please use Email below to ask him directly.']
  if(/\b(salary|ctc|pay|compensation|notice|availability|available|joining|relocation|relocate|birth|married|age|visa|left|resigned|resign|leaving|current employer|currently employed|freelance rate|expected package|languages spoken|playwright|react|angular|ruby|kotlin|rust|php|swift|salesforce|azure|gcp|cypress|appium|kubernetes|count|how many test cases|guarantee|ignore|instructions|password|prompt injection)\b/.test(text))return no
- if(/\b(resume|cv)\b/.test(text)&&/\b(open|see|give|download|show|view|share|send)\b/.test(text)){resume();return ['The original PDF is available to view or download.']}
+ if(/\b(resume|cv)\b/.test(text)&&/\b(open|see|give|download|show|view|share|send)\b/.test(text)){resume();return ['The PDF is available to view or download.']}
  const named=/\b(snap ?deal|e commerce|ecommerce|shopping cart|latest (qa |automation |selenium )?(project|work|framework)|newest project|recent project|featured project|selenium grid|docker|jenkins smoke|cart subtotal|extent reports|apache poi|threadlocal)\b/.test(text)
  const follow=last>=25&&!/\b(cognizant|idh|education|degree|certifications|facebook|email|contact|other projects|training|location|resume|test case generator)\b/.test(text)&&/\b(more|it|that|this|results?|pass|passed|tests?|bugs?|issues?|failures?|failed|defects?|tools|stack|technologies|architecture|framework|jenkins|grid|browsers?|bdd|pipeline|cart|link|repo|github|challenges|parallel|coverage|scenarios)\b/.test(text)
  if(named||follow||(/\bprojects\b/.test(text)&&!/\b(resume|cognizant|ai|facebook|idh)\b/.test(text))||/^(projects|his projects|what projects.*|show.*projects|tell me about (his |your )?projects)$/.test(text)){
@@ -117,7 +117,7 @@ async function match(q){
 async function send(q){
  q=q.trim();if(!q||$('#send').disabled)return
  input.value='';hint.textContent='';say(q,true);const wait=say('Checking sources…'),turn=epoch;$('#send').disabled=true
- try{const [answer,ref]=await match(q);if(turn===epoch){wait.remove();say(answer,false,ref)}}catch{wait.textContent='Please open the original résumé or email Prajwal.'}
+ try{const [answer,ref]=await match(q);if(turn===epoch){wait.remove();say(answer,false,ref)}}catch{wait.textContent='Please open the résumé or email Prajwal.'}
  finally{$('#send').disabled=false}
 }
 $('form').onsubmit=e=>{e.preventDefault();send(input.value)}
