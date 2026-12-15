@@ -1,0 +1,6 @@
+const fs = require('node:fs')
+process.chdir(__dirname)
+require('./prepare.cjs')
+const src = ['engine.txt','indexvec.txt','facts.js','widget.txt'].map(file=>fs.readFileSync(file,'utf8')).join('\n')
+fs.writeFileSync('../public/zoro/widget.js','(()=>{\n'+src+'\n})();')
+fs.copyFileSync('../node_modules/@ternlight/base/pkg-web/tern_engine_bg.wasm','../public/zoro/tern_engine_bg.wasm')

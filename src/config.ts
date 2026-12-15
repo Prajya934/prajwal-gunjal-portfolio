@@ -3,7 +3,7 @@ export const config = {
     "name": "Prajwal",
     "fullName": "Prajwal Gunjal",
     "title": "Quality Engineer | Automation Testing",
-    "description": "Quality Engineer with hands-on experience in Selenium WebDriver, Java, TestNG and Jenkins (CI/CD), along with manual and functional testing. Handled 1,500+ test cases on the Intelligent Delivery History (IDH) application, building automation with the Page Object Model, Maven and XPath, with backend data validation in SQL. Also built an AI-based test case generator prototype using Claude and prompt engineering. Seeking an Automation Test Engineer role in Pune or remote."
+    "description": "Quality Engineer with hands-on experience in Selenium WebDriver, Java, TestNG and Jenkins (CI/CD), along with manual and functional testing. Automated regression checks for the Intelligent Delivery History (IDH) application, building automation with the Page Object Model, Maven and XPath, with backend data validation in SQL. Also built an AI-based test case generator prototype using Claude and prompt engineering. Seeking an Automation Test Engineer role in Pune or remote."
   },
   "social": {
     "github": "Prajya934",
@@ -12,15 +12,15 @@ export const config = {
   },
   "about": {
     "title": "About Me",
-    "description": "Quality Engineer with hands-on experience in Selenium WebDriver, Java, TestNG and Jenkins (CI/CD), along with manual and functional testing. Handled 1,500+ test cases on the Intelligent Delivery History (IDH) application, building automation with the Page Object Model, Maven and XPath, with backend data validation in SQL. Also built an AI-based test case generator prototype using Claude and prompt engineering. Seeking an Automation Test Engineer role in Pune or remote."
+    "description": "Quality Engineer with hands-on experience in Selenium WebDriver, Java, TestNG and Jenkins (CI/CD), along with manual and functional testing. Automated regression checks for the Intelligent Delivery History (IDH) application, building automation with the Page Object Model, Maven and XPath, with backend data validation in SQL. Also built an AI-based test case generator prototype using Claude and prompt engineering. Seeking an Automation Test Engineer role in Pune or remote."
   },
   "experiences": [
     {
-      "position": "Analyst Trainee – Quality Engineering",
+      "position": "Quality Engineer Trainee",
       "company": "Cognizant Technology Solutions",
       "period": "14 Feb 2026 - 19 Oct 2026",
       "location": "Pune, Maharashtra, India",
-      "description": "Handled 1,500+ IDH test cases; automated regression workflows using Selenium, Java and TestNG. Built reusable scripts for pagination, page size, navigation and data verification using XPath, explicit waits and JavaScript Executor. Configured Jenkins/Maven runs, validated backend data with SQL, reported defects with logs and screenshots, performed functional testing on ShipExec Management Studio and Thin Client, and explored Postman and AI-based test generation.",
+      "description": "Automated delivery history regression workflows using Selenium, Java and TestNG. Built reusable scripts for pagination, page size, navigation and data verification using XPath, explicit waits and JavaScript Executor. Configured Jenkins/Maven runs, validated backend data with SQL, reported defects with logs and screenshots, performed functional testing on ShipExec Management Studio and Thin Client, and explored Postman and AI-based test generation.",
       "responsibilities": [],
       "technologies": [
         "Java",
@@ -270,11 +270,11 @@ export const config = {
   "projects": [
     {
       "id": 5,
-      "title": "Snapdeal – End-to-End Test Automation Framework",
+      "title": "Snapdeal Test Automation Framework",
       "category": "Featured QA Automation Project",
       "technologies": "Java, Selenium WebDriver, TestNG, Cucumber BDD, Maven, POM, Apache POI, Extent Reports, Jenkins, Docker, Selenium Grid",
-      "description": "Built a reusable e-commerce automation framework with data-driven testing, ThreadLocal browser management, parallel execution and CI reporting. Verified Jenkins smoke (7/7) and BDD (12/12), plus Chrome and Firefox on Linux Grid (3/3 each). Includes real execution evidence and four potential defects documented for investigation.",
-      "image": "https://raw.githubusercontent.com/Prajya934/snapdeal-automation-framework/main/docs/evidence/Jenkins-Extent-Report.webp",
+      "description": "I automated product search, price sorting and cart updates. The tests check that changing quantity updates the subtotal. I also documented four search and sorting issues for review.",
+      "image": import.meta.env.BASE_URL + "images/snapdeal.webp",
       "imageLabel": "Actual Jenkins execution report",
       "link": "https://github.com/Prajya934/snapdeal-automation-framework"
     },

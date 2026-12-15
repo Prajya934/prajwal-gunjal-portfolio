@@ -38,7 +38,7 @@
   <rect x="760" y="400" width="360" height="190" rx="24" fill="#121722" stroke="#8e6cff" stroke-opacity=".45"/>
   <text x="790" y="445" fill="#fff" font-size="20" font-family="Arial, sans-serif" font-weight="700">Coverage Highlights</text>
   <g font-family="Arial, sans-serif" font-size="16" fill="#d9dce4">
-    <text x="790" y="490">• 1,500+ handled test cases</text>
+    <text x="790" y="490">• Pagination and page size checks</text>
     <text x="790" y="522">• Dynamic XPath + explicit waits</text>
     <text x="790" y="554">• Logs and screenshots on failure</text>
   </g>
