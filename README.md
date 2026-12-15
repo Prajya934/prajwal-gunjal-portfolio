@@ -1,6 +1,6 @@
 # Prajwal Gunjal — Quality Engineering Portfolio
 
-[Open the portfolio](https://prajya934.github.io/prajwal-gunjal-portfolio/) · [Download my résumé](https://prajya934.github.io/prajwal-gunjal-portfolio/resume.pdf) · [Snapdeal framework](https://github.com/Prajya934/snapdeal-automation-framework)
+[Open the portfolio](https://prajya934.github.io/prajwal-gunjal-portfolio/) · [Download my résumé](https://prajya934.github.io/prajwal-gunjal-portfolio/resume.pdf?v=dbf77f9) · [Snapdeal framework](https://github.com/Prajya934/snapdeal-automation-framework)
 
 React and TypeScript portfolio with scroll-controlled animation, recruiter mode, interactive QA simulations and source-linked ZORO answers. The Snapdeal report contains recorded results, while the latest commit comes from GitHub when available. The original template license is retained.
 

@@ -8,7 +8,7 @@ import './studio.css'
 const base=import.meta.env.BASE_URL
 const repo=config.projects[0].link
 const mail='gunjalprajwal69@gmail.com'
-const cv=<a className="pill" href={base+'resume.pdf'}>Résumé ↗</a>
+const cv=<a className="pill" href={base+'resume.pdf?v=dbf77f9'}>Résumé ↗</a>
 function Motion({name}:{name:string}){
  const ref=useRef<HTMLVideoElement>(null)
  useEffect(()=>{
@@ -64,7 +64,7 @@ export default function Portfolio(){
  <a className="desk" href="#behind-code" aria-label="Explore Behind the Code"><Motion name="desk"/><span>How I work ↓</span></a>
  <div><div className="tag">QA &amp; AUTOMATION</div><h2>Quality <br/>Engineer</h2><div className="actions buddies">
 <a className="pill friend lilac" href="#work">Explore My Work<b aria-hidden="true">→</b></a>
-<a className="pill friend" href={base+"resume.pdf"} download>Download Resume<b aria-hidden="true">↓</b></a>
+<a className="pill friend" href={base+"resume.pdf?v=dbf77f9"} download="Prajwal_Gunjal_QA_Automation_2027_Revised.pdf">Download Resume<b aria-hidden="true">↓</b></a>
 <a className="pill friend" href="#contact">Let’s Connect<b aria-hidden="true">♡</b></a>
 </div></div>
  </section>
@@ -78,6 +78,6 @@ export default function Portfolio(){
  <h3>Cognizant · Feb – Oct 2026</h3><p>Automated delivery workflows with Java and Selenium, verified backend data with SQL and ran regression checks through Jenkins.</p>
  <h3>Snapdeal automation framework</h3><p>TestNG, Cucumber and Selenium Grid for shopping cart, search and sorting tests.</p>
  <p>B.Sc. Computer Science · 7.91/10</p>
- <div className="actions"><a className="pill lilac" href={base+'resume.pdf'} onClick={()=>dialog.current?.close()}>View résumé ↗</a><a className="pill" href={repo}>Project ↗</a><a className="pill" href={'mailto:'+mail}>Email</a></div></dialog>
+ <div className="actions"><a className="pill lilac" href={base+'resume.pdf?v=dbf77f9'} onClick={()=>dialog.current?.close()}>View résumé ↗</a><a className="pill" href={repo}>Project ↗</a><a className="pill" href={'mailto:'+mail}>Email</a></div></dialog>
  </div>
 }

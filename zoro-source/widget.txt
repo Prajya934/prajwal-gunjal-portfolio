@@ -1,5 +1,5 @@
 const rootURL=new URL('.',document.currentScript.src||location.href)
-const media=window.zFiles||{}, pdf=media.pdf||new URL('../resume.pdf?v=4d6de30',rootURL).href
+const media=window.zFiles||{}, pdf=media.pdf||new URL('../resume.pdf?v=dbf77f9',rootURL).href
 const host=document.createElement('div');host.id='zoro-qa';document.body.append(host)
 const sh=host.attachShadow({mode:'open'})
 const orb='<svg width="46" height="46" viewBox="0 0 54 54" aria-hidden="true"><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#75ffdb"/><stop offset=".55" stop-color="#ceb5ff"/><stop offset="1" stop-color="#8643ff"/></linearGradient></defs><g fill="none" stroke="url(#t)" stroke-width="1.5"><ellipse rx="25" ry="16" transform="translate(27 27) rotate(-42)"/><ellipse rx="25" ry="16" transform="translate(27 27) rotate(42)"/><circle r="19" cx="27" cy="27"/></g><path d="M19 18h18L24 33h12v4H17v-3l13-12H19z" fill="url(#t)"/></svg>'
@@ -36,20 +36,20 @@ dialog header{background:#171222;font-size:14px;flex-wrap:wrap;padding:10px 14px
 <form><input aria-label="Ask about Prajwal" placeholder="Ask about Prajwal…" maxlength="400" required autocomplete="off"><button id="mic" type="button" aria-label="Dictate a question" title="Dictate a question" aria-pressed="false"><svg width="19" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v4M8 23h8"/></svg></button><button id="send" aria-label="Send">↑</button></form>
 <div id="hint"></div><footer><button id="cv">Résumé ↗</button><span class="sp"></span><a href="mailto:gunjalprajwal69@gmail.com">Email</a><button id="clear">Reset</button></footer>
 </section>
-<dialog aria-label="Prajwal Gunjal résumé" data-lenis-prevent><header><b>Résumé</b><small>PDF · 2 pages</small><span class="sp"></span><a id="openPDF" target="_blank" rel="noopener">Open PDF ↗</a><a id="savePDF" download="Prajwal_Gunjal_Adv-2027.pdf" class="action">Download ↓</a><button class="x" id="dismiss" aria-label="Close résumé">×</button></header><div id="paper" tabindex="0"></div></dialog>`
+<dialog aria-label="Prajwal Gunjal résumé" data-lenis-prevent><header><b>Résumé</b><small>PDF · 2 pages</small><span class="sp"></span><a id="openPDF" target="_blank" rel="noopener">Open PDF ↗</a><a id="savePDF" download="Prajwal_Gunjal_QA_Automation_2027_Revised.pdf" class="action">Download ↓</a><button class="x" id="dismiss" aria-label="Close résumé">×</button></header><div id="paper" tabindex="0"></div></dialog>`
 const $=s=>sh.querySelector(s),box=$('#chat'),launch=$('#launch'),log=$('#log'),input=$('input'),dlg=$('dialog'),paper=$('#paper'),hint=$('#hint')
 $('#openPDF').href=$('#savePDF').href=pdf
 function pause(){document.querySelector('video[data-demo]')?.pause()}
 function resume(n=1){
  pause()
- if(!paper.childElementCount)for(let i=0;i<2;i++){let img=document.createElement('img');img.alt='Résumé page '+(i+1);img.src=media['p'+i]||new URL('page'+i+'.png?v=4d6de30',rootURL).href;paper.append(img)}
+ if(!paper.childElementCount)for(let i=0;i<2;i++){let img=document.createElement('img');img.alt='Résumé page '+(i+1);img.src=media['p'+i]||new URL('page'+i+'.png?v=dbf77f9',rootURL).href;paper.append(img)}
  if(!dlg.open)dlg.showModal()
  const scroll=()=>paper.scrollTop=n===2?paper.lastChild.offsetTop-paper.offsetTop:0
  paper.firstChild.onload=scroll;requestAnimationFrame(scroll)
 }
 $('#dismiss').onclick=()=>dlg.close();$('#cv').onclick=()=>resume()
 document.addEventListener('click',e=>{
- const a=e.target.closest?.('a[href$="resume.pdf"],[data-open-cv]')
+ const a=e.target.closest?.('a[href$="resume.pdf"],a[href*="resume.pdf?"]:not([download]),[data-open-cv]')
  if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();e.stopPropagation();a.closest('dialog')?.close();resume()}
 },true)
 function say(s,user=false,ref=''){
