@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="pwBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f231e"/>
+    </linearGradient>
+    <linearGradient id="pwAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2ead33"/>
+      <stop offset="1" stop-color="#0a9edc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#pwBg)"/>
+  <circle cx="660" cy="110" r="180" fill="#2ead33" fill-opacity="0.1"/>
+  <circle cx="140" cy="400" r="160" fill="#0a9edc" fill-opacity="0.1"/>
+  <rect x="64" y="64" width="672" height="372" rx="22" fill="#111a2b" stroke="#2ead33" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="102" cy="102" r="7" fill="#f43f5e"/>
+  <circle cx="126" cy="102" r="7" fill="#f59e0b"/>
+  <circle cx="150" cy="102" r="7" fill="#2ead33"/>
+  <rect x="526" y="86" width="176" height="32" rx="16" fill="#2ead33" fill-opacity="0.16" stroke="#2ead33" stroke-opacity="0.6"/>
+  <text x="614" y="107" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">6/6 CI PASSING</text>
+  <line x1="64" y1="138" x2="736" y2="138" stroke="#334155" stroke-width="1.5"/>
+  <text x="104" y="196" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">Playwright + Python</text>
+  <text x="104" y="232" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="500">pytest  •  Page Object Model  •  GitHub Actions CI</text>
+  <g font-family="Consolas, monospace" font-size="15">
+    <rect x="104" y="264" width="592" height="34" rx="8" fill="#0b1220"/>
+    <text x="122" y="286" fill="#2ead33">PASSED</text>
+    <text x="196" y="286" fill="#e2e8f0">test_valid_login_opens_inventory[chromium]</text>
+    <rect x="104" y="308" width="592" height="34" rx="8" fill="#0b1220"/>
+    <text x="122" y="330" fill="#2ead33">PASSED</text>
+    <text x="196" y="330" fill="#e2e8f0">test_price_sort_low_to_high[chromium]</text>
+    <rect x="104" y="352" width="592" height="34" rx="8" fill="#0b1220"/>
+    <text x="122" y="374" fill="#2ead33">PASSED</text>
+    <text x="196" y="374" fill="#e2e8f0">test_cart_page_shows_added_item[chromium]</text>
+  </g>
+</svg>
