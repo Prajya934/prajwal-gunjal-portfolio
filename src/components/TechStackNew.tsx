@@ -7,88 +7,115 @@ interface TechItem {
   url: string;
 }
 
+const makeBadgeIcon = (label: string, bg: string, fg = "#ffffff") =>
+  `data:image/svg+xml;utf8,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${bg}"/><text x="32" y="39" text-anchor="middle" fill="${fg}" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">${label}</text></svg>`
+  )}`;
+
 const techStack: TechItem[][] = [
   [
     {
-      "name": "Java",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-0.svg"),
-      "url": "https://www.java.com/"
+      name: "Java",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-0.svg",
+      url: "https://www.java.com/",
     },
     {
-      "name": "Selenium",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-1.svg"),
-      "url": "https://www.selenium.dev/"
+      name: "Selenium",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-1.svg",
+      url: "https://www.selenium.dev/",
     },
     {
-      "name": "TestNG",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-2.svg"),
-      "url": "https://testng.org/"
+      name: "Playwright",
+      icon: makeBadgeIcon("PW", "#2EAD33"),
+      url: "https://playwright.dev/python/",
     },
     {
-      "name": "Maven",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-3.svg"),
-      "url": "https://maven.apache.org/"
+      name: "TestNG",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-2.svg",
+      url: "https://testng.org/",
     },
     {
-      "name": "Jenkins",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-4.svg"),
-      "url": "https://www.jenkins.io/"
-    }
+      name: "pytest",
+      icon: makeBadgeIcon("PY", "#0A9EDC"),
+      url: "https://docs.pytest.org/",
+    },
   ],
   [
     {
-      "name": "Cucumber",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-5.svg"),
-      "url": "https://cucumber.io/"
+      name: "Cucumber",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-5.svg",
+      url: "https://cucumber.io/",
     },
     {
-      "name": "Postman",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-6.svg"),
-      "url": "https://www.postman.com/"
+      name: "Maven",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-3.svg",
+      url: "https://maven.apache.org/",
     },
     {
-      "name": "SQL",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-7.svg"),
-      "url": "https://www.postgresql.org/"
+      name: "Jenkins",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-4.svg",
+      url: "https://www.jenkins.io/",
     },
     {
-      "name": "Python",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-8.svg"),
-      "url": "https://www.python.org/"
+      name: "Docker",
+      icon: makeBadgeIcon("DK", "#2496ED"),
+      url: "https://www.docker.com/",
     },
     {
-      "name": "Git",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-9.svg"),
-      "url": "https://git-scm.com/"
-    }
+      name: "GitHub Actions",
+      icon: makeBadgeIcon("CI", "#2088FF"),
+      url: "https://github.com/features/actions",
+    },
   ],
   [
     {
-      "name": "GitHub",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-10.svg"),
-      "url": "https://github.com/Prajya934"
+      name: "Postman",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-6.svg",
+      url: "https://www.postman.com/",
     },
     {
-      "name": "Claude AI",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-11.svg"),
-      "url": "https://claude.ai/"
+      name: "SQL",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-7.svg",
+      url: "https://www.postgresql.org/",
     },
     {
-      "name": "Power BI",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-12.svg"),
-      "url": "https://powerbi.microsoft.com/"
+      name: "Python",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-8.svg",
+      url: "https://www.python.org/",
     },
     {
-      "name": "Excel",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-13.svg"),
-      "url": "https://www.microsoft.com/microsoft-365/excel"
+      name: "Git",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-9.svg",
+      url: "https://git-scm.com/",
     },
     {
-      "name": "VS Code",
-      "icon": (import.meta.env.BASE_URL + "images/tech/tech-14.svg"),
-      "url": "https://code.visualstudio.com/"
-    }
-  ]
+      name: "GitHub",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-10.svg",
+      url: "https://github.com/Prajya934",
+    },
+  ],
+  [
+    {
+      name: "Claude AI",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-11.svg",
+      url: "https://claude.ai/",
+    },
+    {
+      name: "Power BI",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-12.svg",
+      url: "https://powerbi.microsoft.com/",
+    },
+    {
+      name: "Excel",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-13.svg",
+      url: "https://www.microsoft.com/microsoft-365/excel",
+    },
+    {
+      name: "VS Code",
+      icon: import.meta.env.BASE_URL + "images/tech/tech-14.svg",
+      url: "https://code.visualstudio.com/",
+    },
+  ],
 ];
 
 const TechStackNew = () => {
