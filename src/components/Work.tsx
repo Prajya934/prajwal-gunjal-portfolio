@@ -4,7 +4,6 @@ import WorkImage from "./WorkImage";
 import { config } from "../config";
 import { Link } from "react-router-dom";
 
-
 const Work = () => {
   const actions = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -19,7 +18,6 @@ const Work = () => {
     };
   }, []);
 
-
   return (
     <div className="work-section" id="work">
       <div className="work-container section-container">
@@ -27,18 +25,22 @@ const Work = () => {
           <h2>
             My <span>Work</span>
           </h2>
-          <p>Browser automation, regression testing and AI-assisted test design.</p>
+          <p>Browser automation, Playwright CI, regression testing, e-commerce QA and AI-assisted test design.</p>
         </div>
 
         <div className="work-flex">
-          {config.projects.slice(0, 5).map((project, index) => (
+          {config.projects.map((project, index) => (
             <div className={index === 0 ? "work-box featured-project" : "work-box"} key={project.id}>
               <div className="work-card-top">
                 <div className="work-card-number">0{index + 1}</div>
                 <div className="work-card-category">{project.category}</div>
               </div>
 
-              <WorkImage image={project.image} alt={`${project.imageLabel || "Illustration"} — ${project.title}`} link={project.link} />
+              <WorkImage
+                image={project.image}
+                alt={`${project.imageLabel || "Illustration"} — ${project.title}`}
+                link={project.link}
+              />
               <span className="project-image-label">{project.imageLabel || "Project illustration"}</span>
 
               <div className="work-info">
@@ -48,13 +50,31 @@ const Work = () => {
                     <p>{project.description}</p>
                   </div>
                 </div>
-                {index === 0 && <div className="runs"><span>Jenkins smoke · 7/7</span><span>BDD · 12/12</span></div>}
-                <h5>Tools & features</h5>
+                {index === 0 && (
+                  <div className="runs">
+                    <span>Jenkins smoke · 7/7</span>
+                    <span>BDD · 12/12</span>
+                  </div>
+                )}
+                <h5>Tools &amp; features</h5>
                 <p className="work-tools">{project.technologies}</p>
-                {index === 0 && <div ref={actions} className="project-actions">
-                  <a href={project.link} target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
-                  <button type="button" onClick={() => window.dispatchEvent(new Event("zoro:snapdeal"))}>Ask ZORO about Snapdeal</button>
-                </div>}
+                {index === 0 && (
+                  <div ref={actions} className="project-actions">
+                    <a href={project.link} target="_blank" rel="noopener noreferrer">
+                      View on GitHub ↗
+                    </a>
+                    <button type="button" onClick={() => window.dispatchEvent(new Event("zoro:snapdeal"))}>
+                      Ask ZORO about Snapdeal
+                    </button>
+                  </div>
+                )}
+                {index !== 0 && project.link && (
+                  <div className="project-actions">
+                    <a href={project.link} target="_blank" rel="noopener noreferrer">
+                      {project.link.includes("github.io") ? "Open Live Site ↗" : "View on GitHub ↗"}
+                    </a>
+                  </div>
+                )}
               </div>
             </div>
           ))}
