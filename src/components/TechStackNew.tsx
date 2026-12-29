@@ -62,7 +62,7 @@ const techStack: TechItem[][] = [
       url: "https://www.docker.com/",
     },
     {
-      name: "GitHub Actions",
+      name: "GH Actions",
       icon: makeBadgeIcon("CI", "#2088FF"),
       url: "https://github.com/features/actions",
     },
