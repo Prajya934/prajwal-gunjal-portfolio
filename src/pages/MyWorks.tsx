@@ -1,8 +1,14 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { config } from "../config";
 import "./MyWorks.css";
 
 const MyWorks = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    document.body.style.overflow = "auto";
+  }, []);
+
   return (
     <div className="myworks-page">
       <div className="myworks-header">
@@ -12,7 +18,7 @@ const MyWorks = () => {
         <h1>
           All <span>Works</span>
         </h1>
-        <p>A collection of all my projects and creations</p>
+        <p>A collection of all my projects and creations ({config.projects.length} total)</p>
       </div>
 
       <div className="myworks-grid">
@@ -22,7 +28,12 @@ const MyWorks = () => {
             <>
               <div className="myworks-card-number">0{index + 1}</div>
               <div className="myworks-card-image">
-                <img src={project.image} alt={`${project.imageLabel || "Illustration"} — ${project.title}`} loading="lazy" decoding="async" />
+                <img
+                  src={project.image}
+                  alt={`${project.imageLabel || "Illustration"} — ${project.title}`}
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
               <div className="myworks-card-info">
                 <small className="project-image-label">{project.imageLabel || "Project illustration"}</small>
