@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="ngBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080b12"/>
+      <stop offset="1" stop-color="#171430"/>
+    </linearGradient>
+    <linearGradient id="ngNeon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ngBg)"/>
+  <circle cx="190" cy="140" r="190" fill="#00e5ff" fill-opacity="0.1"/>
+  <circle cx="640" cy="370" r="200" fill="#8b5cf6" fill-opacity="0.14"/>
+  <rect x="64" y="64" width="672" height="372" rx="22" fill="#111622" stroke="url(#ngNeon)" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="104" y="102" width="44" height="44" rx="12" fill="url(#ngNeon)"/>
+  <path d="M117 134V114l18 20V114" stroke="#080b12" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="164" y="135" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">NEXUS<tspan fill="#00e5ff">GEAR</tspan></text>
+  <rect x="524" y="106" width="174" height="34" rx="17" fill="#00e5ff" fill-opacity="0.12" stroke="#00e5ff" stroke-opacity="0.6"/>
+  <text x="611" y="128" text-anchor="middle" fill="#00e5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">LIVE DEMO STORE</text>
+  <text x="104" y="210" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">Games &amp; Pro Gaming Gear</text>
+  <text x="104" y="246" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="19">16 Items  •  PC / PS5 / Xbox  •  Cart &amp; Promos  •  data-testid</text>
+  <g transform="translate(104 282)">
+    <rect width="180" height="106" rx="14" fill="url(#ngNeon)" fill-opacity="0.22" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <text x="20" y="42" fill="#00e5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">GAMES</text>
+    <text x="20" y="76" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">PC · PS5 · Xbox</text>
+  </g>
+  <g transform="translate(304 282)">
+    <rect width="180" height="106" rx="14" fill="#8b5cf6" fill-opacity="0.18" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="20" y="42" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PRO GEAR</text>
+    <text x="20" y="76" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">Headsets &amp; More</text>
+  </g>
+  <g transform="translate(504 282)">
+    <rect width="194" height="106" rx="14" fill="#0b1220" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="20" y="42" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PROMO CODES</text>
+    <text x="20" y="76" fill="#f8fafc" font-family="Consolas, monospace" font-size="19" font-weight="700">NEXUS10</text>
+  </g>
+</svg>
