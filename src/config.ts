@@ -279,6 +279,26 @@ export const config = {
       "link": "https://github.com/Prajya934/snapdeal-automation-framework"
     },
     {
+      "id": 6,
+      "title": "Playwright Python Automation Suite",
+      "category": "QA Automation & CI/CD",
+      "technologies": "Python, Playwright, pytest, Page Object Model, pytest-html, GitHub Actions",
+      "description": "Built a 6-test smoke and regression suite (login, error handling, price sorting, cart updates) using Playwright, pytest and POM. Configured GitHub Actions CI for headless Chromium execution — passing 6/6 with HTML reports and automatic failure screenshots.",
+      "image": (import.meta.env.BASE_URL + "images/playwright.svg"),
+      "imageLabel": "6/6 passing on GitHub Actions CI",
+      "link": "https://github.com/Prajya934/playwright-python-demo"
+    },
+    {
+      "id": 7,
+      "title": "NEXUS GEAR – Gaming E-Commerce Store",
+      "category": "Full Frontend Web App (QA-Ready)",
+      "technologies": "HTML5, CSS3, JavaScript, localStorage, GitHub Pages, data-testid",
+      "description": "Built a responsive gaming & gear storefront featuring 16 PC, PS5 & Xbox items, live search, category/platform filters, sorting, wishlist, persistent cart, promo codes (NEXUS10/GAMER500) and demo checkout — instrumented with semantic data-testid selectors for UI automation.",
+      "image": (import.meta.env.BASE_URL + "images/nexus-gear.svg"),
+      "imageLabel": "Live storefront on GitHub Pages",
+      "link": "https://prajya934.github.io/GAMING/"
+    },
+    {
       "id": 1,
       "title": "IDH – Test Automation Framework",
       "category": "Automation Testing",
@@ -332,12 +352,15 @@ export const config = {
       "tools": [
         "Java",
         "Selenium",
+        "Playwright",
         "TestNG",
+        "pytest",
         "Cucumber",
         "POM",
         "Maven",
-        "XPath",
+        "Docker",
         "Jenkins",
+        "GitHub Actions",
         "Git",
         "GitHub"
       ]
