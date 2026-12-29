@@ -1,8 +1,11 @@
 .myworks-page {
   min-height: 100vh;
-  background-color: var(--backgroundColor);
+  background-color: #0a0c12;
+  color: #f8fafc;
   padding: 80px 40px;
   box-sizing: border-box;
+  position: relative;
+  z-index: 5;
 }
 
 .myworks-header {
@@ -12,18 +15,18 @@
 
 .back-button {
   display: inline-block;
-  color: var(--accentColor);
+  color: #c2a4ff;
   text-decoration: none;
   font-size: 16px;
   margin-bottom: 30px;
   transition: all 0.3s ease;
   padding: 10px 20px;
-  border: 1px solid var(--accentColor);
+  border: 1px solid #c2a4ff;
   border-radius: 30px;
 }
 
 .back-button:hover {
-  background: var(--accentColor);
+  background: #c2a4ff;
   color: #000;
 }
 
@@ -35,12 +38,12 @@
 }
 
 .myworks-header h1 span {
-  color: var(--accentColor);
+  color: #c2a4ff;
 }
 
 .myworks-header p {
   font-size: 18px;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .myworks-grid {
@@ -55,18 +58,20 @@
   display: block;
   color: inherit;
   text-decoration: none;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 15px;
   overflow: hidden;
   transition: all 0.3s ease;
   position: relative;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 .myworks-card:hover {
-  transform: translateY(-10px);
-  border-color: var(--accentColor);
-  box-shadow: 0 20px 40px rgba(194, 164, 255, 0.15);
+  transform: translateY(-8px);
+  border-color: #c2a4ff;
+  box-shadow: 0 20px 40px rgba(194, 164, 255, 0.18);
 }
 
 .myworks-card-number {
@@ -74,18 +79,19 @@
   top: 15px;
   left: 15px;
   font-size: 14px;
-  color: var(--accentColor);
+  color: #c2a4ff;
   font-weight: 600;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0, 0, 0, 0.65);
   padding: 5px 12px;
   border-radius: 20px;
-  z-index: 1;
+  z-index: 2;
 }
 
 .myworks-card-image {
   width: 100%;
   height: 220px;
   overflow: hidden;
+  background: #111622;
 }
 
 .myworks-card-image img {
@@ -112,20 +118,20 @@
 
 .myworks-card-category {
   font-size: 14px;
-  color: var(--accentColor);
+  color: #c2a4ff;
   margin-bottom: 12px;
 }
 
 .myworks-card-description {
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.78);
   line-height: 1.6;
   margin-bottom: 15px;
 }
 
 .myworks-card-tech {
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.58);
   line-height: 1.5;
 }
 
